@@ -75,24 +75,48 @@ namespace Demo
 
             //#endregion
 
-            #region Q8
+            //#region Q8
 
-            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward
+            ////Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward
 
-            double[] arr = { 25.5, 40.0 };
-            Console.WriteLine("Before replace: " + arr.Length);
-            ReplaceArray(ref arr);
-            Console.WriteLine("After replace: " + arr.Length);
+            //double[] arr = { 25.5, 40.0 };
+            //Console.WriteLine("Before replace: " + arr.Length);
+            //ReplaceArray(ref arr);
+            //Console.WriteLine("After replace: " + arr.Length);
 
+            //#endregion
+
+            #region Q9
+
+            // Write a method bool TryGetPrice(string title, out double price) that returns true and sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it and print the price if found
+
+            if (TryGetPrice("Clean Codeeeee", out double price))
+            {
+                Console.WriteLine("Price: " + price);
+            }
+            else
+            {
+                Console.WriteLine("Price: " + price);
+            }
             #endregion
         }
 
-        public static void ReplaceArray(ref double[] prices) {
-
-            prices = new double[] { 10.0, 12.5, 15.0 };
-
-        
+        public static bool TryGetPrice(string title, out double price) { 
+            if (title == "Clean Code") {
+                price = 25.5;
+                return true;
+            } else {
+                price = 0;
+                return false;
+            }
         }
+
+        //public static void ReplaceArray(ref double[] prices) {
+
+        //    prices = new double[] { 10.0, 12.5, 15.0 };
+
+
+        //}
 
 
         //public static void ApplyDiscount(double[] prices) {
