@@ -26,14 +26,36 @@ namespace Demo
             //PrintWelcomeMessage();
             //#endregion
 
-            #region Q4
-            // Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
-            PrintBookTitle("Clean Code");
+            //#region Q4
+            //// Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+            //PrintBookTitle("Clean Code");
+            //#endregion
+
+            #region Q5
+
+            // Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
+
+            int pages = 400;
+
+            Console.WriteLine("before bonus pages: " + pages);
+            AddBonusPages(pages);
+            Console.WriteLine("After bonus pages: " + pages);
+
+            // this because the method passing the value of pages don't passing the variable  
+
             #endregion
         }
-        public static void PrintBookTitle(string title) {
-            Console.WriteLine("Book title: " + title);
+
+        public static int  AddBonusPages(int pages) {
+            pages += 50;
+            
+            return pages;
         }
+
+
+        //public static void PrintBookTitle(string title) {
+        //    Console.WriteLine("Book title: " + title);
+        //}
 
 
 
