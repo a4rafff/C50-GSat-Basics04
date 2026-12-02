@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.Drawing;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Demo
 {
@@ -60,20 +61,40 @@ namespace Demo
             //#endregion
 
 
-            #region Q7
-            // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.Call it and print pages afterward. How is the result different from question 5 ?
+            //#region Q7
+            //// Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.Call it and print pages afterward. How is the result different from question 5 ?
 
-            int pages = 400;
+            //int pages = 400;
 
-            Console.WriteLine("before bonus pages: " + pages);
-            AddBonusPages(ref pages);
-            Console.WriteLine("After bonus pages: " + pages);
+            //Console.WriteLine("before bonus pages: " + pages);
+            //AddBonusPages(ref pages);
+            //Console.WriteLine("After bonus pages: " + pages);
 
-            // this because the method passing the reference of pages variable so it will change the value of pages variable in main method
+            //// this because the method passing the reference of pages variable so it will change the value of pages variable in main method
 
+
+            //#endregion
+
+            #region Q8
+
+            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length afterward
+
+            double[] arr = { 25.5, 40.0 };
+            Console.WriteLine("Before replace: " + arr.Length);
+            ReplaceArray(ref arr);
+            Console.WriteLine("After replace: " + arr.Length);
 
             #endregion
         }
+
+        public static void ReplaceArray(ref double[] prices) {
+
+            prices = new double[] { 10.0, 12.5, 15.0 };
+
+        
+        }
+
+
         //public static void ApplyDiscount(double[] prices) {
         //    prices[0] -= 5;
         //}
@@ -84,12 +105,12 @@ namespace Demo
         //    return pages;
         //}
 
-        public static int AddBonusPages(ref int pages)
-        {
-            pages += 50;
+        //public static int AddBonusPages(ref int pages)
+        //{
+        //    pages += 50;
 
-            return pages;
-        }
+        //    return pages;
+        //}
 
 
         //public static void PrintBookTitle(string title) {
