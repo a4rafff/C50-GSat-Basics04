@@ -109,15 +109,30 @@ namespace Demo
 
             //#endregion
 
-            #region Q11
-            PrintBookInfo(pages: 600, title: "Clean Code");
+            //#region Q11
+            //PrintBookInfo(pages: 600, title: "Clean Code");
+
+            //#endregion
+
+            #region Q12
+
+            // Write a method PrintAllTitles(params string[] titles) that prints each title on its own line. Call it with three book titles.
+
+            PrintAllTitles("Clean Code", "The Pragmatic Programmer", "Design Patterns");
 
             #endregion
         }
 
-        public static void PrintBookInfo(string title, int pages = 300) { 
-          Console.WriteLine($"Book title: {title}, Pages: {pages}");
+        public static void PrintAllTitles(params string[] titles) {
+
+            foreach (string title in titles) {
+                Console.WriteLine(title);
+            }
         }
+
+        //public static void PrintBookInfo(string title, int pages = 300) { 
+        //  Console.WriteLine($"Book title: {title}, Pages: {pages}");
+        //}
 
         //public static bool TryGetPrice(string title, out double price) { 
         //    if (title == "Clean Code") {
