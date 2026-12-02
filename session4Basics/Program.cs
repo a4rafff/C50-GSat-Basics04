@@ -45,29 +45,51 @@ namespace Demo
 
             //#endregion
 
-            #region Q6
+            //#region Q6
 
-            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
+            ////Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
 
 
-            double[] prices = { 25.5, 40.0 };
-            Console.WriteLine("Before discount: " + prices[0]);
-            ApplyDiscount(prices);
-            Console.WriteLine("After discount: " + prices[0]);
+            //double[] prices = { 25.5, 40.0 };
+            //Console.WriteLine("Before discount: " + prices[0]);
+            //ApplyDiscount(prices);
+            //Console.WriteLine("After discount: " + prices[0]);
 
-            //because in reference type when aplly in the same object passin by reference and passing value give me the same result and in this case have two address in stack  refer same object in heap,
+            ////because in reference type when aplly in the same object passin by reference and passing value give me the same result and in this case have two address in stack  refer same object in heap,
+
+            //#endregion
+
+
+            #region Q7
+            // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.Call it and print pages afterward. How is the result different from question 5 ?
+
+            int pages = 400;
+
+            Console.WriteLine("before bonus pages: " + pages);
+            AddBonusPages(ref pages);
+            Console.WriteLine("After bonus pages: " + pages);
+
+            // this because the method passing the reference of pages variable so it will change the value of pages variable in main method
+
 
             #endregion
         }
-        public static void ApplyDiscount(double[] prices) {
-            prices[0] -= 5;
-        }
+        //public static void ApplyDiscount(double[] prices) {
+        //    prices[0] -= 5;
+        //}
 
         //public static int  AddBonusPages(int pages) {
         //    pages += 50;
 
         //    return pages;
         //}
+
+        public static int AddBonusPages(ref int pages)
+        {
+            pages += 50;
+
+            return pages;
+        }
 
 
         //public static void PrintBookTitle(string title) {
