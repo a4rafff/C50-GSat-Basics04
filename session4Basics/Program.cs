@@ -31,26 +31,43 @@ namespace Demo
             //PrintBookTitle("Clean Code");
             //#endregion
 
-            #region Q5
+            //#region Q5
 
-            // Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
+            //// Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
 
-            int pages = 400;
+            //int pages = 400;
 
-            Console.WriteLine("before bonus pages: " + pages);
-            AddBonusPages(pages);
-            Console.WriteLine("After bonus pages: " + pages);
+            //Console.WriteLine("before bonus pages: " + pages);
+            //AddBonusPages(pages);
+            //Console.WriteLine("After bonus pages: " + pages);
 
-            // this because the method passing the value of pages don't passing the variable  
+            //// this because the method passing the value of pages don't passing the variable  
+
+            //#endregion
+
+            #region Q6
+
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
+
+
+            double[] prices = { 25.5, 40.0 };
+            Console.WriteLine("Before discount: " + prices[0]);
+            ApplyDiscount(prices);
+            Console.WriteLine("After discount: " + prices[0]);
+
+            //because in reference type when aplly in the same object passin by reference and passing value give me the same result and in this case have two address in stack  refer same object in heap,
 
             #endregion
         }
-
-        public static int  AddBonusPages(int pages) {
-            pages += 50;
-            
-            return pages;
+        public static void ApplyDiscount(double[] prices) {
+            prices[0] -= 5;
         }
+
+        //public static int  AddBonusPages(int pages) {
+        //    pages += 50;
+
+        //    return pages;
+        //}
 
 
         //public static void PrintBookTitle(string title) {
